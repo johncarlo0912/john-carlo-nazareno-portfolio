@@ -1,3 +1,6 @@
+# Project decisions
+- Keep this resume-based personal portfolio as a single page; its content is one profile rather than separately managed site sections.
+
 <!-- LOVABLE:BEGIN -->
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
