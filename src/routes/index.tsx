@@ -8,6 +8,7 @@ import {
   Code2,
   Database,
   Download,
+  Link2,
   Mail,
   MapPin,
   Menu,
@@ -139,15 +140,6 @@ const experience = [
       "Built an IT asset management application in VB.NET and Microsoft SQL Server to centralize hardware and software tracking, reduce manual entry errors, and improve asset accountability.",
   },
   {
-    period: "Dec 2024 — Feb 2025",
-    role: "Freelance FileMaker Pro Developer",
-    company: "In-Depth Hosting",
-    responsibilities: [
-      "Worked directly with the business owner to analyze workflows and develop FileMaker Pro enhancements.",
-      "Optimized database structures and relationships for data integrity, consistency, and system performance.",
-    ],
-  },
-  {
     period: "Oct 2022 — Dec 2025",
     role: "Software Developer",
     company: "Fabtech International Corporation",
@@ -158,6 +150,15 @@ const experience = [
     ],
     contribution:
       "Contributed to the vehicle request and deployment, production monitoring, and recruitment modules featured above.",
+  },
+  {
+    period: "Dec 2024 — Feb 2025",
+    role: "Freelance FileMaker Pro Developer",
+    company: "In-Depth Hosting",
+    responsibilities: [
+      "Worked directly with the business owner to analyze workflows and develop FileMaker Pro enhancements.",
+      "Optimized database structures and relationships for data integrity, consistency, and system performance.",
+    ],
   },
   {
     period: "May 2021 — Sep 2022",
@@ -353,6 +354,7 @@ function Index() {
               <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-muted-foreground">
                 <span className="inline-flex items-center gap-2"><MapPin aria-hidden="true" className="size-4 text-primary" /> Tondo, Manila, Philippines</span>
                 <span className="inline-flex items-center gap-2"><Briefcase aria-hidden="true" className="size-4 text-primary" /> 6+ years across IT & development</span>
+                <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/80 px-3 py-1.5 text-foreground"><span className="size-2 rounded-full bg-technical" /> Open to opportunities</span>
               </div>
             </div>
 
@@ -589,6 +591,9 @@ function Index() {
                 <a href="tel:09524705078" className="inline-flex w-fit items-center gap-2 rounded-full border border-primary-foreground/30 px-5 py-3.5 text-sm font-medium text-primary-foreground transition hover:bg-primary-foreground/10">
                   <Phone aria-hidden="true" className="size-4" /> Call 09524705078
                 </a>
+                <a href="https://www.linkedin.com/in/john-carlo-nazareno-733547159/" target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-2 rounded-full border border-primary-foreground/30 px-5 py-3.5 text-sm font-medium text-primary-foreground transition hover:bg-primary-foreground/10">
+                  <Link2 aria-hidden="true" className="size-4" /> LinkedIn profile <ArrowUpRight aria-hidden="true" className="size-4" />
+                </a>
               </div>
             </div>
           </div>
@@ -600,6 +605,7 @@ function Index() {
         <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
           <a className="footer-link" href="mailto:jcnazareno18@gmail.com"><Mail aria-hidden="true" className="size-4" /> jcnazareno18@gmail.com</a>
           <a className="footer-link" href="tel:09524705078"><Phone aria-hidden="true" className="size-4" /> 09524705078</a>
+          <a className="footer-link" href="https://www.linkedin.com/in/john-carlo-nazareno-733547159/" target="_blank" rel="noreferrer"><Link2 aria-hidden="true" className="size-4" /> LinkedIn</a>
           <a className="footer-link" href={resumeUrl} download="John-Carlo-Nazareno-Resume.pdf"><Download aria-hidden="true" className="size-4" /> Resume</a>
         </div>
       </footer>

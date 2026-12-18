@@ -78,18 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { title: "John Carlo Nazareno — IT Professional & FileMaker Developer" },
+        { title: "John Carlo Nazareno — IT Professional & Claris FileMaker Developer" },
         {
           name: "description",
           content:
-            "Portfolio of John Carlo Nazareno: IT support, systems administration, and business application development with Claris FileMaker Pro.",
+            "Portfolio of John Carlo Nazareno: IT support, systems administration, e-commerce operations, and business application development with Claris FileMaker Pro.",
         },
         { name: "author", content: "John Carlo Nazareno" },
-        { property: "og:title", content: "John Carlo Nazareno — IT Professional & FileMaker Developer" },
+        { property: "og:title", content: "John Carlo Nazareno — IT Professional & Claris FileMaker Developer" },
         {
           property: "og:description",
           content:
-            "IT support, systems administration, and business application development with Claris FileMaker Pro.",
+            "IT support, systems administration, e-commerce operations, and business application development with Claris FileMaker Pro.",
         },
       { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary" },
@@ -99,7 +99,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
