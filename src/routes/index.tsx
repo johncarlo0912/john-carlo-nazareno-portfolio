@@ -140,6 +140,15 @@ const experience = [
       "Built an IT asset management application in VB.NET and Microsoft SQL Server to centralize hardware and software tracking, reduce manual entry errors, and improve asset accountability.",
   },
   {
+    period: "Dec 2024 — Feb 2025",
+    role: "Freelance FileMaker Pro Developer",
+    company: "In-Depth Hosting",
+    responsibilities: [
+      "Worked directly with the business owner to analyze workflows and develop FileMaker Pro enhancements.",
+      "Optimized database structures and relationships for data integrity, consistency, and system performance.",
+    ],
+  },
+  {
     period: "Oct 2022 — Dec 2025",
     role: "Software Developer",
     company: "Fabtech International Corporation",
@@ -150,15 +159,6 @@ const experience = [
     ],
     contribution:
       "Contributed to the vehicle request and deployment, production monitoring, and recruitment modules featured above.",
-  },
-  {
-    period: "Dec 2024 — Feb 2025",
-    role: "Freelance FileMaker Pro Developer",
-    company: "In-Depth Hosting",
-    responsibilities: [
-      "Worked directly with the business owner to analyze workflows and develop FileMaker Pro enhancements.",
-      "Optimized database structures and relationships for data integrity, consistency, and system performance.",
-    ],
   },
   {
     period: "May 2021 — Sep 2022",
